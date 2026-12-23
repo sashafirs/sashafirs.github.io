@@ -164,6 +164,8 @@ html[data-k=cult] input, html[data-k=cult] textarea{border-radius:14px;backgroun
 .hero.h2 .shade{transform:rotate(18deg);top:40%;background:linear-gradient(180deg,transparent,rgba(20,8,4,.5))}
 .hero.h3{height:120px;width:120px;border-radius:50%;margin:0 auto 22px}
 .pcard.main h3{padding-right:28px}
+.cost .only{display:block;font-style:normal;font-weight:600;font-size:14px;color:#f2a56f;margin-top:2px}
+.cost .row+p{margin-top:8px}
 .brand{gap:10px;text-transform:none}.brand>span{flex:1}.brand .b-m{flex:2;text-align:center}.brand .b-r{text-align:right}
 html[data-k=cult] .brand .b-l{font-family:"Inter Tight",sans-serif;font-weight:500;text-transform:uppercase;letter-spacing:0;font-size:12px}html[data-k=cult] .brand .b-m{color:var(--a1)}
 html[data-k=cult] h1{font-size:clamp(24px,6.6vw,52px)}html[data-k=cult] h1 em{padding-left:1em}
@@ -330,8 +332,8 @@ html[data-k=cult] h1{font-size:clamp(24px,6.6vw,52px)}html[data-k=cult] h1 em{pa
       </div>
 
       <div class="cost">
-        <div class="row"><span>Пробное занятие</span><b>$35</b></div>
-        <p>Если после пробного берёте абонемент, эти $35 засчитываются в него</p>
+        <div class="row"><span>Пробное занятие<em class="only">для индивидуальных занятий</em></span><b>бесплатно</b></div>
+        <p>При записи на абонемент оно учитывается как первое занятие</p>
         <div class="row"><span>Абонемент на 8 занятий в месяц</span><b>$320</b></div>
         <div class="row"><span>Абонемент на 12 занятий в месяц</span><b>$420</b></div>
       </div>
@@ -346,7 +348,7 @@ html[data-k=cult] h1{font-size:clamp(24px,6.6vw,52px)}html[data-k=cult] h1 em{pa
         <div class="price" data-single>
           <div class="pcard opt-p main" data-v="Индивидуально, пробное занятие">
             <h3>Записаться на пробное занятие</h3>
-            <div class="p">$35, засчитываются в абонемент · выберем удобное время</div>
+            <div class="p">Бесплатно для индивидуальных занятий · выберем удобное время</div>
           </div>
           <div class="pcard opt-p small" data-v="Хочу рассмотреть мини-группу">
             <div class="p">Хочу рассмотреть занятия в мини-группе</div>
